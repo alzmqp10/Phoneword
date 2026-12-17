@@ -1,0 +1,5 @@
+namespace Phoneword;
+
+class PhonewordTranslator
+{
+}
